@@ -44,7 +44,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'proj-1',
     title: 'Goomi Community',
-    role: 'Lead iOS Intern',
+    role: 'Lead iOS Intern| Team of 3',
     timeline: 'Jan 2025 – July 2025',
     category: 'iOS',
     description: 'A scalable social learning iOS app fostering community engagement through real-time interactions.',
@@ -57,7 +57,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'proj-2',
     title: 'FlashGen',
-    role: 'Creator & Developer',
+    role: 'Creator & Developer | Team of 2',
     timeline: 'July 2025 – Present',
     category: 'AI',
     description: 'AI-powered flashcard app that generates study cards from topics, difficulty levels, or uploaded PDFs.',
@@ -70,7 +70,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'proj-3',
     title: 'Vision3D',
-    role: 'iOS Developer',
+    role: 'iOS Developer | Solo Project',
     timeline: 'Oct 2024 – Dec 2024',
     category: 'AR/VR',
     description: 'Immersive 3D vision features on VisionOS using RealityKit and modular Xcode structure.',
