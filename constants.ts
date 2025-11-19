@@ -103,14 +103,14 @@ export const SKILLS: SkillCategory[] = [
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: 't1',
-    name: 'Sarah Jenkins',
-    role: 'Senior Product Manager',
+    name: 'Stella Meng',
+    role: 'CEO',
     company: 'Goomi Academy',
     text: 'Shreyas transformed our MVP into a robust, production-ready iOS application. His ability to handle complex data syncing with Realm while maintaining a buttery smooth UI was impressive.'
   },
   {
     id: 't2',
-    name: 'David Chen',
+    name: 'Yasin Shah',
     role: 'Tech Lead',
     company: 'Headstarter',
     text: 'In just 5 weeks, Shreyas shipped multiple full-stack AI projects that would take others months. His grasp of integrating LLMs into consumer-facing products is top-tier.'
